@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>OCR Demo</title>
+  <script src="ocr.js"></script>
+  <link rel="stylesheet" href="ocr.css">
+</head>
+<body onload="ocrDemo.funcionCarga()">
+  <div id="contenedor-principal" style="text-align: center;">
+    <h1>OCR Demo (k-NN simple)</h1>
+    <canvas id="canvas" width="200" height="200" style="background:#000;"></canvas>
+    <div style="margin-top:10px;">
+      <label>Dígito: <input id="digito" type="number" min="0" max="9"></label>
+      <button onclick="ocrDemo.entrenar()">Entrenar</button>
+      <button onclick="ocrDemo.probar()">Probar</button>
+      <button onclick="ocrDemo.reiniciarCanvas()">Borrar pantalla</button>
+      <button onclick="ocrDemo.limpiarMuestras()">Limpiar muestras</button>
+    </div>
+    <p id="estado"></p>
+    <p>Dibuja un número de 0-9. Cada cuadrado blanco equivale a un pixel (20x20).</p>
+    <p>Predicciones/Entrenamiento suceden en un servidor local en <code>/api</code>.</p>
+  </div>
+</body>
+</html>
